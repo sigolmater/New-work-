@@ -7,7 +7,7 @@ import MetricsDisplay from './MetricsDisplay';
 import BaselinePanel from './BaselinePanel';
 
 const CountrysideBlackholeProduction = () => {
-  const { params, setParams, baseline, setBaseline, metrics, compute, reset } = useEnergyMetrics();
+  const { params, setParams, baseline, setBaseline, metrics, reset } = useEnergyMetrics();
 
   const updateParam = (key, val) => setParams(p => ({ ...p, [key]: val }));
 
@@ -24,7 +24,6 @@ const CountrysideBlackholeProduction = () => {
         <BaselinePanel baseline={baseline} onUpload={setBaseline} />
         <div className="control-buttons">
           <button onClick={reset} className="reset-button">Reset Parameters</button>
-          <button onClick={compute} className="recalculate-button">Recalculate Metrics</button>
         </div>
       </div>
 

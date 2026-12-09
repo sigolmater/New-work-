@@ -50,7 +50,6 @@ describe('CountrysideBlackholeProduction Component', () => {
   test('renders control buttons', () => {
     render(<CountrysideBlackholeProduction />);
     expect(screen.getByText(/Reset Parameters/i)).toBeInTheDocument();
-    expect(screen.getByText(/Recalculate Metrics/i)).toBeInTheDocument();
   });
 
   test('slider changes update parameter values', () => {
